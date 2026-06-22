@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EASY LEARN</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">EASY LEARN</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <h1>Become a UI/UX Designer</h1>
+    <p>Learn Design Thinking, Wireframing, Prototyping & Portfolio Building</p>
+    <button onclick="scrollToGenerator()">Get Started</button>
+</header>
+
+<section class="features">
+    <div class="card">
+        <h3>Design Thinking</h3>
+        <p>Learn how to solve real user problems.</p>
+    </div>
+
+    <div class="card">
+        <h3>Figma</h3>
+        <p>Create stunning wireframes and prototypes.</p>
+    </div>
+
+    <div class="card">
+        <h3>Portfolio</h3>
+        <p>Build industry-ready UI/UX projects.</p>
+    </div>
+</section>
+
+<section class="generator" id="generator">
+    <h2>UI/UX Roadmap Generator</h2>
+
+    <select id="level">
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+    </select>
+
+    <input type="number" id="hours" placeholder="Hours per Day">
+
+    <button onclick="generateRoadmap()">Generate</button>
+
+    <div id="result"></div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
